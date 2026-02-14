@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+<head>
+  <title>Post List</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="container mt-5">
+  <h2 class="text-center mb-4">Recent Posts</h2>
+
+  <table class="table table-bordered table-striped text-center">
+    <thead class="table-dark">
+      <tr>
+        <th>ID</th>
+        <th>Title</th>
+        <th>Content</th>
+        <th>Author</th>
+      </tr>
+    </thead>
+
+    <tbody>
+  {% for post in posts %}
+  <tr>
+    <td>{{ post.id }}</td>
+    <td>{{ post.title }}</td>
+    <td>{{ post.content }}</td>
+    <td>{{ post.author.username }}</td>
+  </tr>
+  {% endfor %}
+</tbody>
+
+
+  </table>
+
+</div>
+
+</body>
+</html>
